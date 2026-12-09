@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tool output / reports (don't commit scan results)
+*.json
+*.csv
+!requirements.txt
+hosts.json
+report.json
+
+# Toolkit state
+.ethical-hacking-toolkit/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

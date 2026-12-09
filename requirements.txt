@@ -1,0 +1,6 @@
+# Ethical Hacking Toolkit - Python dependencies
+#
+# Only netscan (the ARP network scanner) needs an external package.
+# portscan and mac_changer use the Python standard library only.
+
+scapy>=2.5.0
